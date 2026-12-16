@@ -269,12 +269,6 @@ body.con-carro{padding-bottom:90px}
 // producto: [nombre, foto (img/bebidas/<foto>.jpg o ''; varias separadas con | se van turnando), [[unidades del bulto o 0 si es precio suelto, precio, precio por unidad opcional (si no, bulto / unidades)], ...]]
 const BEBIDAS = [
   // con el cartel "Producto destacado" (4º dato: categoría para el buscador; 5º: precio anterior del bulto → cartel OFERTA)
-  ['Producto destacado', [
-    ['Producto destacado', [
-      ['Más Loco que una Cabra Durazno / Frutos Rojos', 'mas-loco-cabra', [[6, 24999, 4250]], 'vinos'],
-      ['Más Loco que una Cabra Chenin Dulce (blanco)', 'mas-loco-chenin', [[6, 22000, 3800]], 'vinos'],   // pedido de Bruno, 22/11/2026
-    ]],
-  ]],
   ['Cervezas', [
     ['Latas 473 cc', [
       ['Brahma lata 473 cc', 'brahma-473', [[6, 11000]]],
@@ -347,6 +341,7 @@ const BEBIDAS = [
       ['Más Loco que una Cabra Durazno / Frutos Rojos', 'mas-loco-cabra', [[6, 24999, 4250]]],
     ]],
     ['Blancos', [
+      ['Más Loco que una Cabra Chenin Dulce (blanco)', 'mas-loco-chenin', [[6, 22000, 3800]]],
       ['Federico de Alvear extra dulce', 'federico-alvear-dulce', [[6, 24500, 4250]]],
       ['Cosecha Tardía Norton', 'cosecha-tardia', [[6, 25200, 4450]]],
       ['Santa Julia Chenin dulce', 'santa-julia-dulce', [[6, 49200, 8500]]],
@@ -400,7 +395,6 @@ const BEBIDAS = [
     ]],
     ['New Style', [
       ['New Style Raspberry', 'new-style-raspberry', [[0, 4700]]],
-      ['New Style Ananá', '-', [[0, 4700]]],   // '-' = recuadro de la foto en blanco
       ['New Style Durazno', 'new-style-sabores', [[0, 4700]]],
       ['New Style Chicle (Bubble Gum)', 'new-style-evolution', [[0, 4700]]],
     ]],
