@@ -304,19 +304,59 @@ const BEBIDAS = [
       ['Corona botella 710 cc', 'corona-710', [[12, 58000]]],
     ]],
   ]],
+  ['Energizantes', [
+    ['Monster, Red Bull y Speed', [
+      ['Monster Energy (negro)', 'monster-negro', [[6, 16500]]],
+      ['Monster Ultra (blanco)', 'monster-ultra', [[6, 16500]]],
+      ['Monster Ultra Rosá', 'monster-ultra-rosa', [[6, 16500]]],
+      ['Juice Monster Mango Loco', 'monster-mango', [[6, 16500]]],
+      ['Red Bull lata 250 ml', 'red-bull', [[4, 12000]]],
+      ['Speed XXL', 'speed', [[12, 27500]]],
+    ]],
+    // Baly: solo por bulto x6, cada sabor por separado (pedido de Bruno, 04/11/2026)
+    ['Baly lata 473 ml', [
+      ['Baly Frutilla y Durazno lata 473 ml', 'baly-frutilla-durazno', [[6, 15000]]],
+      ['Baly Mango lata 473 ml', 'baly-mango', [[6, 15000]]],
+      ['Baly Sandía lata 473 ml', 'baly-sandia', [[6, 15000]]],
+    ]],
+    ['Baly lata 250 ml', [
+      ['Baly Cereza sin azúcares lata 250 ml', 'baly-cereza-250', [[6, 12500]]],
+      ['Baly Caipirinha (sin alcohol) lata 250 ml', 'baly-caipirinha-250', [[6, 12500]]],
+    ]],
+  ]],
+  ['Aguas y jugos', [
+    ['Aguas saborizadas', [
+      ['Agua saborizada Baggio Fresh sabores 1,5 L', 'baggio-fresh-sabores', [[6, 9750]]],
+    ]],
+    ['Agua mineral', [
+      ['Agua mineral Villamanaos sin gas 600 cc', 'villamanaos-600', [[12, 7200]]],
+    ]],
+    ['Jugos Baggio', [
+      ['Baggio Pronto multifruta 1 L', 'baggio-multifruta-1l', [[8, 15000]]],
+      ['Baggio Fresh naranja 1 L', 'baggio-fresh-15', [[8, 15000]]],
+    ]],
+  ]],
   ['Vinos', [
-    ['1125 y 1225 ml', [
+    ['Tintos', [
       ['Santa Filomena 1125 ml', 'santa-filomena', [[6, 17500]]],
       ['Viñas de Alvear 1225 ml', 'vinas-alvear-1225', [[6, 16000]]],
       ['Viñas de Balbo 1225 ml', 'vinas-balbo-1225', [[6, 16000]]],
-    ]],
-    ['Botellas', [
-      ['Federico de Alvear extra dulce', 'federico-alvear-dulce', [[6, 24500, 4250]]],
       ['Otro Loco Más', 'otro-loco-mas', [[6, 21000, 3750]]],
       ['Hormiga Negra Malbec', 'hormiga-negra', [[6, 15000, 2750]]],
+    ]],
+    ['Saborizados', [
+      ['Más Loco que una Cabra Durazno / Frutos Rojos', 'mas-loco-cabra', [[6, 24999, 4250]]],
+    ]],
+    ['Blancos', [
+      ['Federico de Alvear extra dulce', 'federico-alvear-dulce', [[6, 24500, 4250]]],
       ['Cosecha Tardía Norton', 'cosecha-tardia', [[6, 25200, 4450]]],
       ['Santa Julia Chenin dulce', 'santa-julia-dulce', [[6, 49200, 8500]]],
       ['Emilia Nieto Senetiner Moscatel dulce natural', 'emilia-moscatel', [[0, 7500]]],
+    ]],
+  ]],
+  ['Gaseosas', [
+    ['Gaseosas', [
+      ['Coca-Cola 2,25 L', 'coca-225', [[6, 26500]]],
     ]],
   ]],
   ['Aperitivos', [
@@ -378,39 +418,6 @@ const BEBIDAS = [
       ['Licor de café al coñac Cusenier', 'licor-cafe-conac-cusenier', [[0, 6500]]],
     ]],
   ]],
-  ['Energizantes', [
-    ['Monster, Red Bull y Speed', [
-      ['Monster Energy (negro)', 'monster-negro', [[6, 16500]]],
-      ['Monster Ultra (blanco)', 'monster-ultra', [[6, 16500]]],
-      ['Monster Ultra Rosá', 'monster-ultra-rosa', [[6, 16500]]],
-      ['Juice Monster Mango Loco', 'monster-mango', [[6, 16500]]],
-      ['Red Bull lata 250 ml', 'red-bull', [[4, 12000]]],
-      ['Speed XXL', 'speed', [[12, 27500]]],
-    ]],
-    // Baly: solo por bulto x6, cada sabor por separado (pedido de Bruno, 04/11/2026)
-    ['Baly lata 473 ml', [
-      ['Baly Frutilla y Durazno lata 473 ml', 'baly-frutilla-durazno', [[6, 15000]]],
-      ['Baly Mango lata 473 ml', 'baly-mango', [[6, 15000]]],
-      ['Baly Sandía lata 473 ml', 'baly-sandia', [[6, 15000]]],
-    ]],
-    ['Baly lata 250 ml', [
-      ['Baly Cereza sin azúcares lata 250 ml', 'baly-cereza-250', [[6, 12500]]],
-      ['Baly Caipirinha (sin alcohol) lata 250 ml', 'baly-caipirinha-250', [[6, 12500]]],
-    ]],
-  ]],
-  ['Jugos y gaseosas', [
-    ['Gaseosas', [
-      ['Coca-Cola 2,25 L', 'coca-225', [[6, 26500]]],
-    ]],
-    ['Jugos', [
-      ['Baggio Pronto multifruta 1 L', 'baggio-multifruta-1l', [[8, 15000]]],
-      ['Baggio Fresh naranja 1 L', 'baggio-fresh-15', [[8, 15000]]],
-      ['Agua saborizada Baggio Fresh sabores 1,5 L', 'baggio-fresh-sabores', [[6, 9750]]],
-    ]],
-    ['Aguas', [
-      ['Agua mineral Villamanaos sin gas 600 cc', 'villamanaos-600', [[12, 7200]]],
-    ]],
-  ]],
   ['Petacas', [
     ['Petacas', [
       ['Whisky Doble V petaca', 'petaca-doble-v', [[24, 50400]]],
@@ -422,14 +429,6 @@ const BEBIDAS = [
       ['Aceite de oliva Olivaria extra virgen 500 ml vidrio', 'olivaria-500-vidrio', [[12, 70800]]],
       ['Aceite de oliva Olivaria extra virgen 500 ml plástico', 'olivaria-500-pet', [[15, 58500]]],
       ['Aceite de oliva Olivaria extra virgen 2 litros', 'olivaria-2l', [[6, 75000]]],
-    ]],
-  ]],
-  ['Alfajores', [
-    ['Alfajores', [
-      ['Rasta negro', 'rasta-negro', [[18, 17800]]],
-      ['Rasta blanco', 'rasta-blanco', [[18, 17800]]],
-      ['Alfajor Recova negro', 'recova-negro', [[24, 15500]]],
-      ['Alfajor Recova blanco', 'recova-blanco', [[24, 15500]]],
     ]],
   ]],
 ];
